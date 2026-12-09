@@ -2,10 +2,10 @@ import os
 import re
 
 import streamlit as st
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 from groq import Groq
 
-load_dotenv()
+# load_dotenv()
 
 api_key = os.getenv("GROQ_API_KEY")
 client = Groq(api_key=api_key)
